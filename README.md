@@ -1,2 +1,6 @@
 # vscode-github-setup-maham-kharal-
-checking the git hub commands
+# VS Code GitHub Setup
+
+Name: Maham Kharal
+
+Date: 07-07-2026
